@@ -26,7 +26,7 @@ __int64 start()
 **GetSystemTimeAsFileTime** is the first import called first in **`__security_init_cookie`**
 
 GetSystemTimeAsFileTime is embarassingly easily to recreate within our own code.
-We only need only a few structures. And I do not wish to share my ntdll.h =x
+We only need only a few structures. My [**ntdll.h**](https://github.com/Fyyre/ntdll) can be found here.
 
 We recreate the original GetSystemTimeAsFileTime function, and perform our hooking inside,
 having added a check to determine when our target is decrypted in memory, and unhooking our hook
